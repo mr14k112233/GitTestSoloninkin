@@ -1,0 +1,2 @@
+# GitTestSoloninkin
+Тест репозиторий
